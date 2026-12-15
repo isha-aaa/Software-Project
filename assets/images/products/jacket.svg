@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" width="400" height="320">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f2440"/>
+      <stop offset="100%" stop-color="#334155"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="320" fill="url(#g)"/>
+  <circle cx="340" cy="55" r="68" fill="#fff" opacity="0.07"/>
+  <circle cx="55" cy="285" r="82" fill="#fff" opacity="0.06"/>
+  <path d="M155 115 L200 130 L245 115 L285 150 L265 245 L235 245 L235 170 L235 255 L165 255 L165 170 L165 245 L135 245 L115 150 Z" fill="#fff" opacity="0.95"/><line x1="200" y1="130" x2="200" y2="255" stroke="#f97316" stroke-width="5"/>
+  <text x="200" y="295" text-anchor="middle" fill="#e2e8f0" font-family="Segoe UI, sans-serif" font-size="14" font-weight="600" letter-spacing="1">FASHION</text>
+</svg>
