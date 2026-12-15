@@ -1,0 +1,14 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+tmp/
+temp/
+
+# Uploaded product images (keep placeholder/demo SVGs)
+assets/images/uploads/*
+!assets/images/uploads/.gitkeep
